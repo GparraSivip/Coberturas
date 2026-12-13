@@ -702,7 +702,7 @@ function renderMapa(curr) {
     if (!mapaCobertura) {
       mapa.innerHTML = '';
       mapaCobertura = L.map(mapa, {
-        scrollWheelZoom: true,
+        scrollWheelZoom: false,
         attributionControl: false,
         zoomControl: true,
         minZoom: 4,
